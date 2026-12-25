@@ -1,3 +1,13 @@
+## Author
+BE Artificial Intelligence & Data Science Student
+
+## Skills Demonstrated
+- Data Cleaning
+- SQL Queries
+- Data Analysis
+- Data Visualization
+- Power BI Dashboard Development
+
 # E-Commerce Sales & Profit Analysis Dashboard
 
 ## Project Overview
